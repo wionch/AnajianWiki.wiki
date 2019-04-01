@@ -1,3 +1,15 @@
 # Getting Start
-## QQ辅助脚本接口协议
-[发送消息](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+#### QQ辅助脚本接口协议
+* [001-发送消息接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [002-回复消息接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [003-添加好友接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [004-加群接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [005-通过好友接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [006-留痕接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [007-刷看点接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [008-相册更新接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [009-发说说接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [010-好友动态接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [011-小秘密接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [012-附近动态接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
+* [013-兴趣部落接口](https://github.com/wionch/AnajianWiki/wiki/QQ%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF%E6%8E%A5%E5%8F%A3)
